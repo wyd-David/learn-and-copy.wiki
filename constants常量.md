@@ -1,6 +1,8 @@
+
+***
 manimlib/constants.py下
 
-定义渲染画质
+## 定义渲染画质
 `PRODUCTION_QUALITY_CAMERA_CONFIG = { # -w的画质
     "pixel_height": 1440,
     "pixel_width": 2560,
@@ -25,24 +27,24 @@ LOW_QUALITY_CAMERA_CONFIG = { # -l的画质
     "frame_rate": 15,
 }
 
-# 默认画质
+## 默认画质
 DEFAULT_PIXEL_HEIGHT = PRODUCTION_QUALITY_CAMERA_CONFIG["pixel_height"]
 DEFAULT_PIXEL_WIDTH = PRODUCTION_QUALITY_CAMERA_CONFIG["pixel_width"]
 DEFAULT_FRAME_RATE = 60`
 
-点密度，线宽度
+## 点密度，线宽度
 `DEFAULT_POINT_DENSITY_2D = 25
 DEFAULT_POINT_DENSITY_1D = 250
 
 DEFAULT_STROKE_WIDTH = 4`
 
-画面上坐标的宽高
+## 画面上坐标的宽高
 `FRAME_HEIGHT = 8.0  # 画面高默认8个单位
 FRAME_WIDTH = FRAME_HEIGHT * DEFAULT_PIXEL_WIDTH / DEFAULT_PIXEL_HEIGHT
 FRAME_Y_RADIUS = FRAME_HEIGHT / 2
 FRAME_X_RADIUS = FRAME_WIDTH / 2`
 
-变得光鲜、强壮，使外型更美观
+## 变得光鲜、强壮，使外型更美观
 `SMALL_BUFF = 0.1
 MED_SMALL_BUFF = 0.25
 MED_LARGE_BUFF = 0.5
@@ -51,11 +53,11 @@ LARGE_BUFF = 1
 DEFAULT_MOBJECT_TO_EDGE_BUFFER = MED_LARGE_BUFF # 物体和边的距离
 DEFAULT_MOBJECT_TO_MOBJECT_BUFFER = MED_SMALL_BUFF # 物体之间的距离`
 
-播放时间,1个wait默认1s
+## 播放时间,1个wait默认1s
 `DEFAULT_POINTWISE_FUNCTION_RUN_TIME = 3.0
 DEFAULT_WAIT_TIME = 1.0`
 
-位置坐标
+## 位置坐标
 manim使用三维坐标，并且用numpy array的类型(numpy提供了度量)
 `ORIGIN = np.array((0., 0., 0.))
 UP = np.array((0., 1., 0.))
@@ -79,12 +81,12 @@ BOTTOM = FRAME_Y_RADIUS * DOWN
 LEFT_SIDE = FRAME_X_RADIUS * LEFT
 RIGHT_SIDE = FRAME_X_RADIUS * RIGHT`
 
-数学常数
+## 数学常数
 `PI = np.pi
 TAU = 2 * PI
 DEGREES = TAU / 360`
 
-颜色编码
+## 颜色编码
 `COLOR_MAP = {
     "DARK_BLUE": "#236B8E",
     "DARK_BROWN": "#8B4513",
