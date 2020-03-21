@@ -1,5 +1,5 @@
 # manim目录结构
-
+ 
 ├── manim.py  # manim命令的入口
 ├── stage_scenes.py  # 整理运行过的视频文件(一般没有用)
 └── manimlib  # manim库
